@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 255 255 255;
+  --soft-background: 255 240 242;
+  --primary: 255 76 91;
+  --secondary: 255 225 91;
+  --accent: 255 76 91;
+  --text-primary: 23 23 23;
+  --text-secondary: 148 163 184;
+  --border: 229 231 235;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-text antialiased;
+    font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: rgba(255, 76, 91, 0.16);
+    color: rgb(var(--text-primary));
+  }
+}

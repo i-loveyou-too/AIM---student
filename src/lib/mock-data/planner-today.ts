@@ -1,0 +1,106 @@
+import type { TodayPlannerContent } from "@/types/student";
+
+export const plannerTodayData: TodayPlannerContent = {
+  title: "\uC624\uB298 \uD560 \uC77C",
+  dateLabel: "2026\uB144 3\uC6D4 25\uC77C \uC218\uC694\uC77C",
+  summary: "\uC624\uB298\uC740 \uBCF5\uC2B5 2\uAC1C,\n\uC0C8 \uC9C4\uB3C4 1\uAC1C\uAC00 \uC788\uC5B4\uC694",
+  aiBriefingEyebrow: "AI COACH BRIEFING",
+  aiBriefing:
+    "\uC624\uB298\uC740 \uC554\uAE30\uBCF4\uB2E4 \uC624\uB2F5 \uC815\uB9AC\uC5D0 \uBA3C\uC800 \uC9D1\uC911\uD558\uB294 \uAC8C \uC88B\uC544\uC694. \uC5B4\uC81C \uD2C0\uB9B0 \uBB38\uC81C\uAC00 \uB9CE\uC558\uB358 \uD568\uC218\uC758 \uADF9\uD55C \uB2E8\uC6D0\uC744 \uBA3C\uC800 \uC0B4\uD3B4\uBCF4\uC138\uC694.",
+  focusEyebrow: "TODAY'S FOCUS",
+  focusTitle: "\uC218\uD559 \uC644\uC804 \uC815\uBCF5",
+  examLabel: "\uAE30\uB9D0\uACE0\uC0AC",
+  examDday: "D-14",
+  overviewMetrics: [
+    {
+      label: "\uCD1D \uD559\uC2B5 \uC2DC\uAC04",
+      value: "4\uC2DC\uAC04 20\uBD84",
+      emphasis: true,
+    },
+    {
+      label: "\uC9C4\uD589 \uACFC\uC81C",
+      value: "5\uAC1C",
+    },
+  ],
+  priorityTasks: [
+    {
+      id: "priority-math-review",
+      subject: "\uC218\uD559",
+      title: "\uD655\uD1B5 \uC624\uB2F5\uB178\uD2B8 \uC815\uB9AC",
+      note: "\uC5B4\uC81C \uC624\uB2F5 3\uBB38\uD56D \uC5F0\uACC4 \uBCF5\uC2B5",
+      statusLabel: "\uBA3C\uC800 \uD560 \uC77C",
+      href: "/planner/today",
+    },
+    {
+      id: "priority-english-submit",
+      subject: "\uC601\uC5B4",
+      title: "\uC601\uC5B4 \uC219\uC81C \uC81C\uCD9C",
+      note: "\uC81C\uCD9C \uB9C8\uAC10 \uC804 \uCD5C\uC885 \uD655\uC778",
+      statusLabel: "\uC624\uB298 \uC81C\uCD9C",
+      href: "/assignments/hw-2025-eng-038/submit",
+    },
+  ],
+  tasks: [
+    {
+      id: "task-reading",
+      subject: "\uAD6D\uC5B4",
+      estimatedMinutes: 60,
+      title: "\uBB38\uD559 \uC9C0\uBB38 \uB3C5\uD574 (12-15p)",
+      status: "in_progress",
+      kind: "review",
+      progressPercent: 75,
+      href: "/planner/today",
+      ctaLabel: "\uC2DC\uC791",
+    },
+    {
+      id: "task-physics",
+      subject: "\uACFC\uD559",
+      estimatedMinutes: 45,
+      title: "\uBB3C\uB9AC \uC5ED\uD559 \uBC95\uCE59 \uBCF5\uC2B5",
+      status: "completed",
+      kind: "review",
+      progressPercent: 100,
+      href: "/planner/today",
+    },
+    {
+      id: "task-history",
+      subject: "\uD55C\uAD6D\uC0AC",
+      estimatedMinutes: 30,
+      title: "\uADFC\uD604\uB300\uC0AC \uC8FC\uC694 \uC5F0\uD45C \uC554\uAE30",
+      status: "not_started",
+      kind: "new_concept",
+      progressPercent: 0,
+      href: "/planner/today",
+      ctaLabel: "\uC2DC\uC791",
+    },
+    {
+      id: "task-carryover",
+      subject: "\uC218\uD559",
+      estimatedMinutes: 35,
+      title: "\uD568\uC218\uC758 \uADF9\uD55C \uD06C\uB9BD \uBB38\uC81C \uC7AC\uD480\uC774",
+      status: "not_started",
+      kind: "carryover",
+      progressPercent: 0,
+      href: "/planner/today",
+      ctaLabel: "\uD655\uC778",
+    },
+  ],
+  carryoverAlert: {
+    count: 2,
+    message: "\uC5B4\uC81C \uBBF8\uC644\uB8CC \uACFC\uC81C 2\uAC1C\uAC00 \uC788\uC5B4\uC694",
+    ctaLabel: "\uD655\uC778\uD558\uAE30",
+    href: "/assignments",
+  },
+  actions: [
+    {
+      label: "\uC77C\uC815 \uC870\uC815",
+      href: "/planner",
+      variant: "secondary",
+    },
+    {
+      label: "\uACFC\uC81C \uC81C\uCD9C\uD558\uAE30",
+      href: "/assignments/hw-2025-math-042/submit",
+      variant: "primary",
+    },
+  ],
+};
